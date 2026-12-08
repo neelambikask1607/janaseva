@@ -31,7 +31,7 @@ Vercel| Deployment
 Git & GitHub| Version control
 
 📂 Project Structure
-
+```text
 janaseva/
 ├── public/
 ├── src/
