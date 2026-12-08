@@ -1,37 +1,95 @@
-# Janaseva – Scheme & Scholarship Finder
+JANASEVA – Government Scheme & Scholarship Finder
 
-A React + Vite student-project prototype with a landing page, search, scheme directory, basic eligibility guidance, voice search (browser-dependent), English/Kannada/Hindi labels, and a demo admin page.
+Making Government Schemes and Scholarships Easier to Discover.
 
-## Requirements
-- Node.js LTS (includes npm)
-- VS Code (recommended)
-- Internet connection for first dependency install and optional Google Fonts
+JANASEVA is a web-based platform designed to help students and rural citizens discover relevant government schemes and scholarship opportunities through a simple, user-friendly interface.
 
-## Run on Windows
-1. Extract `janaseva-scheme-portal.zip` to a normal folder (do not work inside the ZIP preview).
-2. Open VS Code.
-3. Select **File → Open Folder** and choose the extracted `janaseva-scheme-portal` folder. The `package.json` file must be visible in the Explorer.
-4. Select **Terminal → New Terminal**.
-5. Run `npm install` and wait for it to finish.
-6. Run `npm run dev`.
-7. Open the `http://localhost:5173` address shown in the terminal.
-8. To stop the development server, press `Ctrl + C` in the terminal.
+The platform provides scheme browsing, scholarship discovery, search functionality, category filtering, and basic eligibility guidance.
 
-If PowerShell blocks `npm.ps1`, choose **Command Prompt** from the terminal dropdown in VS Code and run the same commands there. You do not need to change Windows' script policy just to run npm from Command Prompt.
+🌐 Live Website: https://janaseva-blush.vercel.app
 
-## Project structure
-- `index.html` – browser entry page
-- `src/main.jsx` – React entry point
-- `src/App.jsx` – pages, search, eligibility demo, language labels and admin interactions
-- `src/style.css` – responsive styling
-- `package.json` – dependencies and run commands
+✨ Key Features
 
-## Current limitations
-- Admin changes are saved only in the current browser using localStorage. There is no secure admin login or shared database.
-- Eligibility matching is only a demonstration. It must not be treated as a real government eligibility decision.
-- The sample portals are links to official websites. Always verify scheme conditions, documents and deadlines on the relevant official portal or at the Gram Panchayat.
-- Voice search depends on browser support and microphone permission. Google Chrome is recommended.
-- Never collect Aadhaar numbers, bank account numbers, passwords or other sensitive personal information in this prototype.
+- Scheme Finder: Explore government schemes in one place.
+- Scholarship Finder: Discover scholarship opportunities for students.
+- Search Functionality: Search schemes and scholarships easily.
+- Category Filtering: Filter opportunities based on categories.
+- Eligibility Checker: Get basic guidance based on user-provided details.
+- Multilingual Interface: English, Kannada and Hindi labels.
+- Admin Dashboard: Add, edit and manage scheme information.
+- Responsive Design: Access the platform on desktop and mobile devices.
 
-## Build check
-Run `npm run build` to create a production build in the `dist` folder.
+🛠️ Technologies Used
+
+Technology| Purpose
+React.js| Frontend development
+Vite| Development and build tool
+JavaScript| Application logic
+CSS3| Styling and responsive design
+Firebase| Database integration
+Vercel| Deployment
+Git & GitHub| Version control
+
+📂 Project Structure
+
+janaseva/
+├── public/
+├── src/
+│   ├── data/
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── style.css
+├── index.html
+├── package.json
+└── README.md
+
+🚀 Installation and Setup
+
+Requirements
+
+- Node.js (LTS)
+- npm
+- VS Code
+
+Steps
+
+1. Clone the repository:
+
+git clone YOUR_GITHUB_REPOSITORY_URL
+
+2. Open the project folder:
+
+cd janaseva
+
+3. Install dependencies:
+
+npm install
+
+4. Start the development server:
+
+npm run dev
+
+5. Open the local URL displayed in the terminal.
+
+Build for Production
+
+npm run build
+
+🎯 Project Objective
+
+The main objective of JANASEVA is to improve awareness and accessibility of government schemes and scholarships, particularly for students and rural communities.
+
+⚠️ Limitations
+
+- Eligibility results provide basic guidance and are not official government decisions.
+- Scheme information should be verified through official government portals.
+- The admin dashboard should not be considered a secure government administration system.
+- Users should not enter sensitive information such as Aadhaar numbers, bank account numbers or passwords.
+
+👩‍💻 Developer
+
+Developed as an academic engineering project to explore web development, database integration and deployment.
+
+---
+
+JANASEVA – Bridging the Information Gap.
